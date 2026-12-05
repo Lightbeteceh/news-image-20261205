@@ -21,11 +21,12 @@ INK = (28, 26, 22)
 RED = (158, 27, 27)
 BLUE = (46, 74, 107)
 GREY = (110, 104, 90)
+DARKGREY = (74, 68, 56)
 RULE = (90, 82, 66)
 
 # Same data as stories.json, embedded so a broken stories.json still renders
 # byte-identical output.
-FALLBACK_JSON = r"""{"also":[{"region":"AFRICA","source":"Tunisian officials","tag":"REPORTED","text":"Boat sinks off Tunisia: 23 migrants dead, including four children."},{"region":"MIDDLE EAST","source":"IDF","tag":"CONFIRMED","text":"Israeli forces kill six armed suspects near Syria security zone."},{"region":"UNITED STATES","source":"US officials","tag":"REPORTED","text":"Iran-linked hackers stole US jail data, sent bomb threats via tablets."},{"region":"UNITED STATES","source":"US federal judge","tag":"CONFIRMED","text":"Judge lets Trump administration close Kennedy Center for two years."},{"region":"UNITED STATES","source":"ICE","tag":"CONFIRMED","text":"Man in hospital after being shot by ICE officer in Texas."},{"region":"UNITED STATES","source":"FAA","tag":"CONFIRMED","text":"FAA ground stop and storms snarl US holiday travel."},{"region":"GLOBAL","source":"UK officials","tag":"CONFIRMED","text":"King Charles and tech leaders unveil principles on AI risks."},{"region":"EAST ASIA","source":"US military","tag":"OFFICIAL","text":"US military sets new off-base rules after Okinawa murder case."},{"region":"UNITED STATES","source":"US Commerce Dept.","tag":"REPORTED","text":"Nvidia chief Huang accused of 'willful blindness' over transcript."},{"region":"SE ASIA","source":"ICC","tag":"CONFIRMED","text":"ICC hears testimony linking ex-president Duterte to death squads."},{"region":"LATIN AMERICA","source":"Cuban officials","tag":"REPORTED","text":"Pilot films leaflet drop over Havana; Cuba condemns the stunt."},{"region":"EUROPE","source":"Spanish police","tag":"OFFICIAL","text":"Spain identifies 62 Moroccan spies in Ceuta before mass crossing."},{"region":"EUROPE","source":"EU","tag":"OFFICIAL","text":"EU plans curbs on scrap metal and critical mineral exports."},{"region":"EUROPE","source":"Reuters","tag":"OFFICIAL","text":"Lithuania ends extra troop mission on Kaliningrad border."},{"region":"UNITED STATES","source":"RFE/RL","tag":"REPORTED","text":"US Senate to vote on 7 Dec on Ukraine Support Act, Russia sanctions."},{"region":"EUROPE","source":"Ukrainian officials","tag":"OFFICIAL","text":"Ukraine and Poland say they exposed a Russian sabotage network."},{"region":"RUSSIA","source":"Moscow","tag":"CONFIRMED","text":"Russia summons French and British envoys over fake transcript."},{"region":"MIDDLE EAST","source":"Rights group","tag":"REPORTED","text":"Rights group urges probe into suspected Israeli looting in Gaza."},{"region":"EAST ASIA","source":"Tesla","tag":"CONFIRMED","text":"Tesla's FSD launches in China as a Level 2 driver aid."},{"region":"EUROPE","source":"UK court","tag":"CONFIRMED","text":"Russell Brand appeals rape and sexual assault conviction."},{"region":"UNITED STATES","source":"US Supreme Court","tag":"CONFIRMED","text":"US top court declines to halt Fort Hood firing-squad execution."},{"region":"EAST ASIA","source":"Hong Kong court","tag":"CONFIRMED","text":"Hong Kong activist Joshua Wong appeals 10-year sentence."},{"region":"SOUTH ASIA","source":"Indian officials","tag":"OFFICIAL","text":"India and Bangladesh conclude 6th Joint Boundary Conference."},{"region":"UKRAINE","source":"Ukrenergo","tag":"OFFICIAL","text":"Russian drones hit Ukraine energy sites; power cuts in four regions."},{"region":"GLOBAL","source":"TSMC","tag":"REPORTED","text":"Trump says US leads AI race as TSMC pledges another $100bn."}],"cards":[{"art":"talks","body":"US-mediated talks between Russia and Ukraine ended in Abu Dhabi with no breakthrough. Envoys Witkoff and Kushner now head to Moscow.","headline":"ABU DHABI TALKS END, NO DEAL","kicker":"UKRAINE","region":"UKRAINE","source":"EU/NATO","tag":"REPORTED"},{"art":"blast","body":"An explosion at Russia's Sarov nuclear weapons research centre killed five employees on Thursday evening. The centre blamed an accident.","headline":"SAROV BLAST KILLS FIVE","kicker":"RUSSIA","region":"RUSSIA","source":"Sarov centre","tag":"OFFICIAL"},{"art":"tunnel","body":"Twenty-six died after a truck caught fire in the Jikeng Tunnel in Fujian, China, late on Friday. Thick smoke trapped vehicles behind it.","headline":"TUNNEL FIRE KILLS 26 IN CHINA","kicker":"CHINA","region":"EAST ASIA","source":"CCTV","tag":"CONFIRMED"},{"art":"mine","body":"Militants took hostages, including two Australians, in an attack on the Reko Diq copper-gold mine camp in Balochistan, Pakistan.","headline":"HOSTAGES AT PAKISTAN MINE","kicker":"PAKISTAN","region":"SOUTH ASIA","source":"Barrick","tag":"REPORTED"},{"art":"davos","body":"The World Economic Forum elected outgoing ECB president Christine Lagarde as its next chair on Friday. She starts in late March.","headline":"LAGARDE TO LEAD DAVOS FORUM","kicker":"ECONOMY","region":"EUROPE","source":"WEF","tag":"CONFIRMED"},{"art":"coin","body":"India's central bank raised its key repo rate by 50 basis points to 6% on Friday, its second straight increase, to tame high inflation.","headline":"INDIA HIKES RATES TO 6%","kicker":"INDIA","region":"SOUTH ASIA","source":"RBI","tag":"OFFICIAL"},{"art":"home","body":"Opposition leader Edmundo González returned to Venezuela from exile in Spain on Thursday after more than two years. Crowds greeted him.","headline":"GONZÁLEZ COMES HOME","kicker":"VENEZUELA","region":"LATIN AMERICA","source":"Al Jazeera","tag":"CONFIRMED"},{"art":"gavel","body":"A Hong Kong jury convicted three men of murdering influencer Abby Choi, whose remains were found in 2023. All three got life sentences.","headline":"CHOI MURDER VERDICTS","kicker":"HONG KONG","region":"EAST ASIA","source":"SCMP","tag":"CONFIRMED"},{"art":"waves","body":"Ukraine said Operation Whale retook 37 settlements and over 800 sq km around Oleksandrivka in ten months, pushing Russia out of the region.","headline":"UKRAINE'S WHALE GAINS","kicker":"UKRAINE","region":"UKRAINE","source":"ISW","tag":"OFFICIAL"},{"art":"warning","body":"Trump warned at the Reagan Forum that Washington could launch further action against Iran. Vice-President Vance met Gulf officials.","headline":"TRUMP WARNS TEHRAN AGAIN","kicker":"UNITED STATES","region":"MIDDLE EAST","source":"Reagan Forum","tag":"CONFIRMED"}],"date":"Saturday 5 December 2026","leads":[{"art":"jet","body":"A US Air Force F-16 went down near the Strait of Hormuz on Friday. Its pilot was rescued by an uncrewed drone boat, US Central Command confirmed, and is in good condition.","headline":"F-16 DOWN NEAR HORMUZ, PILOT SAVED BY DRONE BOAT","kicker":"THE STRAIT","region":"HORMUZ","source":"CENTCOM","tag":"CONFIRMED"},{"art":"flames","body":"At least 62 people were killed and 69 injured in unrest across Indonesia's Papua region, police said on Friday, after rallies marking Papua's 1961 independence declaration.","headline":"PAPUA: 62 DEAD AS RIOTS SPREAD","kicker":"INDONESIA","region":"INDONESIA","source":"Indonesian police","tag":"OFFICIAL"},{"art":"court","body":"Former national security adviser John Bolton was sentenced on Friday to six months in prison for mishandling classified information. He pleaded guilty and must pay a $2.25m fine.","headline":"BOLTON GETS SIX MONTHS IN PRISON","kicker":"WASHINGTON","region":"UNITED STATES","source":"Greenbelt court","tag":"CONFIRMED"}],"markets":"MARKETS — FRI 4 DEC CLOSE: DOW 50,761 −0.8% · S&P 7,297 −1.5% · NASDAQ 24,187 −2.4% · GOLD $3,810 +1.0% · BRENT $91.63 −1.4% · WTI $83.18 −1.4% · BTC $48,256 −7.0% · 10Y 5.02%"}"""
+FALLBACK_JSON = r"""{"also":[{"region":"AFRICA","source":"Tunisian officials","tag":"REPORTED","text":"Tunisia boat sinks: 23 migrants dead"},{"region":"MIDDLE EAST","source":"IDF","tag":"CONFIRMED","text":"Israel kills six suspects near Syria zone"},{"region":"UNITED STATES","source":"US officials","tag":"REPORTED","text":"Iran hackers stole jail data, sent bomb threats"},{"region":"UNITED STATES","source":"US federal judge","tag":"CONFIRMED","text":"Kennedy Center to close for 2 years: judge"},{"region":"UNITED STATES","source":"ICE","tag":"CONFIRMED","text":"Man in hospital after ICE shooting in Texas"},{"region":"UNITED STATES","source":"FAA","tag":"CONFIRMED","text":"FAA ground stop, storms snarl holiday travel"},{"region":"GLOBAL","source":"UK officials","tag":"CONFIRMED","text":"King Charles, tech leaders unveil AI principles"},{"region":"EAST ASIA","source":"US military","tag":"OFFICIAL","text":"US sets new off-base rules after Okinawa murder"},{"region":"UNITED STATES","source":"US Commerce Dept.","tag":"REPORTED","text":"Nvidia's Huang accused over transcript"},{"region":"SE ASIA","source":"ICC","tag":"CONFIRMED","text":"ICC hears Duterte linked to death squads"},{"region":"LATIN AMERICA","source":"Cuban officials","tag":"REPORTED","text":"Leaflet drop over Havana; Cuba condemns it"},{"region":"EUROPE","source":"Spanish police","tag":"OFFICIAL","text":"Spain IDs 62 Moroccan spies in Ceuta"},{"region":"EUROPE","source":"EU","tag":"OFFICIAL","text":"EU plans curbs on scrap, mineral exports"},{"region":"EUROPE","source":"Reuters","tag":"OFFICIAL","text":"Lithuania ends Kaliningrad border mission"},{"region":"UNITED STATES","source":"RFE/RL","tag":"REPORTED","text":"Senate to vote 7 Dec on Ukraine Act, sanctions"},{"region":"EUROPE","source":"Ukrainian officials","tag":"OFFICIAL","text":"Ukraine, Poland expose Russian sabotage ring"},{"region":"RUSSIA","source":"Moscow","tag":"CONFIRMED","text":"Russia summons French, UK envoys on transcript"},{"region":"MIDDLE EAST","source":"Rights group","tag":"REPORTED","text":"Probe urged into Israeli looting in Gaza"},{"region":"EAST ASIA","source":"Tesla","tag":"CONFIRMED","text":"Tesla FSD launches in China as Level 2 aid"},{"region":"EUROPE","source":"UK court","tag":"CONFIRMED","text":"Brand appeals rape, assault conviction"},{"region":"UNITED STATES","source":"US Supreme Court","tag":"CONFIRMED","text":"Top court lets Fort Hood execution proceed"},{"region":"EAST ASIA","source":"Hong Kong court","tag":"CONFIRMED","text":"Hong Kong's Wong appeals 10-year sentence"},{"region":"SOUTH ASIA","source":"Indian officials","tag":"OFFICIAL","text":"India, Bangladesh end 6th boundary talks"},{"region":"UKRAINE","source":"Ukrenergo","tag":"OFFICIAL","text":"Drones hit Ukraine grid; cuts in 4 regions"},{"region":"GLOBAL","source":"TSMC","tag":"REPORTED","text":"Trump: US leads AI race as TSMC pledges $100bn"}],"cards":[{"art":"talks","body":"US-mediated talks between Russia and Ukraine ended in Abu Dhabi with no breakthrough. Envoys Witkoff and Kushner now head to Moscow.","headline":"ABU DHABI TALKS END, NO DEAL","kicker":"UKRAINE","region":"UKRAINE","source":"EU/NATO","tag":"REPORTED"},{"art":"blast","body":"An explosion at Russia's Sarov nuclear weapons research centre killed five employees on Thursday evening. The centre blamed an accident.","headline":"SAROV BLAST KILLS FIVE","kicker":"RUSSIA","region":"RUSSIA","source":"Sarov centre","tag":"OFFICIAL"},{"art":"tunnel","body":"Twenty-six died after a truck caught fire in the Jikeng Tunnel in Fujian, China, late on Friday. Thick smoke trapped vehicles behind it.","headline":"TUNNEL FIRE KILLS 26 IN CHINA","kicker":"CHINA","region":"EAST ASIA","source":"CCTV","tag":"CONFIRMED"},{"art":"mine","body":"Militants took hostages, including two Australians, in an attack on the Reko Diq copper-gold mine camp in Balochistan, Pakistan.","headline":"HOSTAGES AT PAKISTAN MINE","kicker":"PAKISTAN","region":"SOUTH ASIA","source":"Barrick","tag":"REPORTED"},{"art":"davos","body":"The World Economic Forum elected outgoing ECB president Christine Lagarde as its next chair on Friday. She starts in late March.","headline":"LAGARDE TO LEAD DAVOS FORUM","kicker":"ECONOMY","region":"EUROPE","source":"WEF","tag":"CONFIRMED"},{"art":"coin","body":"India's central bank raised its key repo rate by 50 basis points to 6% on Friday, its second straight increase, to tame high inflation.","headline":"INDIA HIKES RATES TO 6%","kicker":"INDIA","region":"SOUTH ASIA","source":"RBI","tag":"OFFICIAL"},{"art":"home","body":"Opposition leader Edmundo González returned to Venezuela from exile in Spain on Thursday after more than two years. Crowds greeted him.","headline":"GONZÁLEZ COMES HOME","kicker":"VENEZUELA","region":"LATIN AMERICA","source":"Al Jazeera","tag":"CONFIRMED"},{"art":"gavel","body":"A Hong Kong jury convicted three men of murdering influencer Abby Choi, whose remains were found in 2023. All three got life sentences.","headline":"CHOI MURDER VERDICTS","kicker":"HONG KONG","region":"EAST ASIA","source":"SCMP","tag":"CONFIRMED"},{"art":"waves","body":"Ukraine said Operation Whale retook 37 settlements and over 800 sq km around Oleksandrivka in ten months, pushing Russia out of the region.","headline":"UKRAINE'S WHALE GAINS","kicker":"UKRAINE","region":"UKRAINE","source":"ISW","tag":"OFFICIAL"},{"art":"warning","body":"Trump warned at the Reagan Forum that Washington could launch further action against Iran. Vice-President Vance met Gulf officials.","headline":"TRUMP WARNS TEHRAN AGAIN","kicker":"UNITED STATES","region":"MIDDLE EAST","source":"Reagan Forum","tag":"CONFIRMED"}],"date":"Saturday 5 December 2026","leads":[{"art":"jet","body":"A US Air Force F-16 went down near the Strait of Hormuz on Friday. Its pilot was rescued by an uncrewed drone boat, US Central Command confirmed, and is in good condition.","headline":"F-16 DOWN NEAR HORMUZ, PILOT SAVED BY DRONE BOAT","kicker":"THE STRAIT","region":"HORMUZ","source":"CENTCOM","tag":"CONFIRMED"},{"art":"flames","body":"At least 62 people were killed and 69 injured in unrest across Indonesia's Papua region, police said on Friday, after rallies marking Papua's 1961 independence declaration.","headline":"PAPUA: 62 DEAD AS RIOTS SPREAD","kicker":"INDONESIA","region":"INDONESIA","source":"Indonesian police","tag":"OFFICIAL"},{"art":"court","body":"Former national security adviser John Bolton was sentenced on Friday to six months in prison for mishandling classified information. He pleaded guilty and must pay a $2.25m fine.","headline":"BOLTON GETS SIX MONTHS IN PRISON","kicker":"WASHINGTON","region":"UNITED STATES","source":"Greenbelt court","tag":"CONFIRMED"}],"markets":"MARKETS — FRI 4 DEC CLOSE: DOW 50,761 −0.8% · S&P 7,297 −1.5% · NASDAQ 24,187 −2.4% · GOLD $3,810 +1.0% · BRENT $91.63 −1.4% · WTI $83.18 −1.4% · BTC $48,256 −7.0% · 10Y 5.02%"}"""
 
 
 def output_path():
@@ -106,23 +107,27 @@ def wrap(draw, text, fnt, width):
     return lines
 
 
-def fit_lines(draw, text, width, start_size, max_lines, name="sans", step=1):
-    """Wrap text, shrinking the font until it fits max_lines. Returns (font, lines)."""
+def fit_lines(draw, text, width, start_size, max_lines, name="sans", step=1,
+              min_size=8):
+    """Wrap text, shrinking the font until it fits max_lines, never below
+    min_size (legibility floor). Returns (font, lines)."""
     size = start_size
-    while size >= 8:
+    while size >= min_size:
         fnt = font(name, size)
         lines = wrap(draw, text, fnt, width)
         if len(lines) <= max_lines:
             return fnt, lines
         size -= step
-    fnt = font(name, 8)
+    fnt = font(name, min_size)
     return fnt, wrap(draw, text, fnt, width)[:max_lines]
 
 
 def draw_wrapped(draw, x, y, text, width, start_size, max_lines, fill=INK,
-                 name="sans", leading=None):
-    """Draw wrapped text, auto-shrinking to max_lines. Returns y after last line."""
-    fnt, lines = fit_lines(draw, text, width, start_size, max_lines, name)
+                 name="sans", leading=None, min_size=8):
+    """Draw wrapped text, auto-shrinking to max_lines, never below min_size.
+    Returns y after last line."""
+    fnt, lines = fit_lines(draw, text, width, start_size, max_lines, name,
+                           min_size=min_size)
     lh = leading if leading else int(fnt.size * 1.22)
     for line in lines:
         draw.text((x, y), line, font=fnt, fill=fill)
@@ -150,7 +155,7 @@ def scene_jet(d, x, y, w, h):
     cx, cy = x + int(w * 0.5), y + int(h * 0.34)
     _poly(d, [(cx - 52, cy), (cx - 18, cy - 10), (cx + 34, cy - 4),
               (cx + 58, cy), (cx + 34, cy + 5), (cx - 18, cy + 10)], fill=(40, 44, 52))
-    _poly(d, [(cx - 8, cy - 9), (cx + 6, cy - 26), (cx + 14, cy - 8)], fill=(40, 44, 52))
+    _poly(d, [(cx - 8, cy - 9), (cx + 6, cy - 24), (cx + 14, cy - 8)], fill=(40, 44, 52))
     _poly(d, [(cx - 8, cy + 9), (cx + 2, cy + 24), (cx + 12, cy + 8)], fill=(40, 44, 52))
     bx, by = x + int(w * 0.16), y + int(h * 0.74)
     d.rectangle([bx, by, bx + 74, by + 12], fill=(235, 235, 230))
@@ -186,10 +191,14 @@ def scene_court(d, x, y, w, h):
         d.rectangle([cx - 18, y + int(h * 0.78) - 8, cx + 18, y + int(h * 0.78)],
                     fill=(245, 240, 225))
     d.rectangle([x + 8, y + 6, x + w - 8, y + 12], fill=(120, 96, 66))
-    gx, gy = x + int(w * 0.62), y + int(h * 0.52)
-    d.rectangle([gx, gy, gx + 46, gy + 14], fill=(120, 72, 32))
-    d.rectangle([gx + 18, gy + 14, gx + 24, gy + 44], fill=(90, 55, 25))
-    d.ellipse([gx - 8, gy + 42, gx + 56, gy + 52], fill=(90, 55, 25))
+    gx, gy = x + int(w * 0.62), y + int(h * 0.48)
+    gh = int(h * 0.16)
+    d.rectangle([gx, gy, gx + 46, gy + gh], fill=(120, 72, 32))
+    d.rectangle([gx + 18, gy + gh, gx + 24, gy + gh + int(h * 0.21)],
+                fill=(90, 55, 25))
+    d.ellipse([gx - 8, gy + gh + int(h * 0.21),
+               gx + 56, gy + gh + int(h * 0.21) + int(h * 0.11)],
+              fill=(90, 55, 25))
 
 
 def scene_talks(d, x, y, w, h):
@@ -201,8 +210,10 @@ def scene_talks(d, x, y, w, h):
                y + int(h * 0.66)], fill=(170, 120, 60))
     for i, col in enumerate([(40, 80, 160), (200, 200, 200), (220, 180, 40)]):
         fx = x + int(w * (0.26 + 0.24 * i))
-        d.rectangle([fx, y + 12, fx + 26, y + 44], fill=col)
-        d.rectangle([fx + 12, y + 44, fx + 14, y + 56], fill=INK)
+        fy = y + int(h * 0.15)
+        fh = int(h * 0.45)
+        d.rectangle([fx, fy, fx + 26, fy + fh], fill=col)
+        d.rectangle([fx + 12, fy + fh, fx + 14, y + int(h * 0.9)], fill=INK)
     d.rectangle([x + int(w * 0.1), y + int(h * 0.34), x + int(w * 0.24),
                  y + int(h * 0.5)], fill=(90, 60, 40))
     d.rectangle([x + int(w * 0.76), y + int(h * 0.34), x + int(w * 0.9),
@@ -228,8 +239,8 @@ def scene_blast(d, x, y, w, h):
         pts2.append((cx + int(r * math.cos(ang)), cy + int(r * math.sin(ang))))
     d.polygon(pts2, fill=(250, 210, 80))
     d.ellipse([cx - 8, cy - 8, cx + 8, cy + 8], fill=(255, 240, 160))
-    for sx, sy, sr in [(0.16, 0.22, 9), (0.84, 0.2, 10), (0.12, 0.74, 9),
-                       (0.86, 0.76, 9)]:
+    sr = int(min(w, h) * 0.22)
+    for sx, sy in [(0.16, 0.22), (0.84, 0.2), (0.12, 0.74), (0.86, 0.76)]:
         d.ellipse([x + int(w * sx) - sr, y + int(h * sy) - sr,
                    x + int(w * sx) + sr, y + int(h * sy) + sr], fill=(120, 120, 120))
     d.rectangle([x, y + int(h * 0.88), x + w, y + h], fill=(30, 20, 12))
@@ -246,14 +257,20 @@ def scene_tunnel(d, x, y, w, h):
         lx = x + int(w * (0.1 + 0.18 * i))
         d.line([lx, y + int(h * 0.86), lx + 14, y + int(h * 0.86)], fill=(220, 200, 60),
                width=3)
-    tx, ty = x + int(w * 0.36), y + int(h * 0.45)
-    d.rectangle([tx, ty, tx + 62, ty + 20], fill=(180, 60, 50))
-    d.rectangle([tx + 62, ty + 6, tx + 84, ty + 20], fill=(200, 90, 70))
-    d.ellipse([tx + 8, ty + 18, tx + 22, ty + 30], fill=INK)
-    d.ellipse([tx + 62, ty + 18, tx + 76, ty + 30], fill=INK)
-    for sx, sy, sr in [(0.5, 0.3, 12), (0.62, 0.22, 9), (0.4, 0.24, 8)]:
-        d.ellipse([x + int(w * sx) - sr, y + int(h * sy) - sr,
-                   x + int(w * sx) + sr, y + int(h * sy) + sr], fill=(150, 150, 150))
+    tx, ty = x + int(w * 0.36), y + int(h * 0.42)
+    th = int(h * 0.28)
+    d.rectangle([tx, ty, tx + 62, ty + th], fill=(180, 60, 50))
+    d.rectangle([tx + 62, ty + int(th * 0.3), tx + 84, ty + th],
+                fill=(200, 90, 70))
+    wr = int(h * 0.09)
+    d.ellipse([tx + 8, ty + th - 2, tx + 8 + 2 * wr, ty + th - 2 + 2 * wr],
+              fill=INK)
+    d.ellipse([tx + 62, ty + th - 2, tx + 62 + 2 * wr, ty + th - 2 + 2 * wr],
+              fill=INK)
+    for sx, sy, sr in [(0.5, 0.3, 0.22), (0.62, 0.22, 0.16), (0.4, 0.24, 0.14)]:
+        r = int(h * sr)
+        d.ellipse([x + int(w * sx) - r, y + int(h * sy) - r,
+                   x + int(w * sx) + r, y + int(h * sy) + r], fill=(150, 150, 150))
 
 
 def scene_mine(d, x, y, w, h):
@@ -277,7 +294,8 @@ def scene_mine(d, x, y, w, h):
 
 def scene_davos(d, x, y, w, h):
     d.rectangle([x, y, x + w, y + h], fill=(188, 216, 234))
-    d.ellipse([x + w - 46, y + 8, x + w - 14, y + 40], fill=(240, 200, 60))
+    d.ellipse([x + w - 40, y + int(h * 0.12), x + w - 16,
+               y + int(h * 0.12) + int(h * 0.55)], fill=(240, 200, 60))
     _poly(d, [(x, y + h), (x + int(w * 0.32), y + int(h * 0.2)),
               (x + int(w * 0.64), y + h)], fill=(120, 150, 190))
     _poly(d, [(x + int(w * 0.24), y + int(h * 0.36)),
@@ -302,7 +320,7 @@ def scene_coin(d, x, y, w, h):
     tw = d.textlength(txt, font=fnt)
     d.text((cx - tw / 2, cy - fnt.size / 2 - 4), txt, font=fnt, fill=(90, 65, 15))
     for i, (ox, oy) in enumerate([(0.72, 0.72), (0.82, 0.6), (0.68, 0.56)]):
-        ccx, ccy, cr = x + int(w * ox), y + int(h * oy), 14
+        ccx, ccy, cr = x + int(w * ox), y + int(h * oy), int(min(w, h) * 0.26)
         d.ellipse([ccx - cr, ccy - cr, ccx + cr, ccy + cr], fill=(190, 155, 45))
         d.ellipse([ccx - cr + 3, ccy - cr + 3, ccx + cr - 3, ccy + cr - 3],
                   outline=(150, 115, 30), width=2)
@@ -316,20 +334,23 @@ def scene_coin(d, x, y, w, h):
 
 def scene_home(d, x, y, w, h):
     d.rectangle([x, y, x + w, y + h], fill=(242, 216, 167))
-    d.ellipse([x + w - 48, y + 8, x + w - 16, y + 40], fill=(250, 205, 80))
+    d.ellipse([x + w - 40, y + int(h * 0.1), x + w - 18,
+               y + int(h * 0.1) + int(h * 0.55)], fill=(250, 205, 80))
     d.rectangle([x, y + int(h * 0.8), x + w, y + h], fill=(120, 160, 90))
-    hx, hy = x + int(w * 0.3), y + int(h * 0.38)
-    hw, hh = int(w * 0.42), int(h * 0.42)
+    hx, hy = x + int(w * 0.3), y + int(h * 0.42)
+    hw, hh = int(w * 0.42), int(h * 0.45)
     d.rectangle([hx, hy, hx + hw, hy + hh], fill=(200, 120, 80))
-    _poly(d, [(hx - 8, hy), (hx + hw // 2, hy - 16), (hx + hw + 8, hy)],
+    _poly(d, [(hx - 8, hy), (hx + hw // 2, hy - int(h * 0.2)), (hx + hw + 8, hy)],
           fill=(140, 50, 40))
-    d.rectangle([hx + hw // 2 - 9, hy + hh - 26, hx + hw // 2 + 9, hy + hh],
-                fill=(90, 55, 35))
-    d.rectangle([hx + 10, hy + 10, hx + 26, hy + 26], fill=(180, 220, 240))
-    d.rectangle([hx + hw - 26, hy + 10, hx + hw - 10, hy + 26], fill=(180, 220, 240))
-    d.line([hx + hw + 22, hy - 12, hx + hw + 22, hy + 30], fill=INK, width=3)
-    _poly(d, [(hx + hw + 22, hy - 12), (hx + hw + 52, hy - 4),
-              (hx + hw + 22, hy + 4)], fill=(200, 60, 50))
+    d.rectangle([hx + hw // 2 - 9, hy + hh - int(h * 0.3), hx + hw // 2 + 9,
+                 hy + hh], fill=(90, 55, 35))
+    wy0, wy1 = hy + int(h * 0.15), hy + int(h * 0.15) + int(h * 0.3)
+    d.rectangle([hx + 8, wy0, hx + 22, wy1], fill=(180, 220, 240))
+    d.rectangle([hx + hw - 22, wy0, hx + hw - 8, wy1], fill=(180, 220, 240))
+    px = hx + hw + 18
+    d.line([px, hy - int(h * 0.1), px, hy + int(h * 0.55)], fill=INK, width=3)
+    _poly(d, [(px, hy - int(h * 0.1)), (px + 26, hy + int(h * 0.02)),
+              (px, hy + int(h * 0.14))], fill=(200, 60, 50))
     d.line([x + int(w * 0.1), y + int(h * 0.62), x + int(w * 0.26),
             y + int(h * 0.62)], fill=(90, 90, 90), width=3)
     d.line([x + int(w * 0.1), y + int(h * 0.7), x + int(w * 0.26),
@@ -339,25 +360,31 @@ def scene_home(d, x, y, w, h):
 def scene_gavel(d, x, y, w, h):
     d.rectangle([x, y, x + w, y + h], fill=(221, 208, 184))
     cx = x + w // 2
-    d.line([cx, y + 14, cx, y + int(h * 0.78)], fill=(90, 70, 50), width=5)
-    d.line([cx - 42, y + 26, cx + 42, y + 26], fill=(90, 70, 50), width=5)
+    top = y + int(h * 0.12)
+    beam = y + int(h * 0.32)
+    base = y + int(h * 0.78)
+    d.line([cx, top, cx, base], fill=(90, 70, 50), width=5)
+    d.line([cx - 42, beam, cx + 42, beam], fill=(90, 70, 50), width=5)
     for sgn in (-1, 1):
         px = cx + sgn * 42
-        d.line([px, y + 26, px, y + 44], fill=(90, 70, 50), width=3)
-        d.polygon([(px - 20, y + 44), (px + 20, y + 44), (px, y + 58)],
+        d.line([px, beam, px, beam + int(h * 0.16)], fill=(90, 70, 50), width=3)
+        d.polygon([(px - 18, beam + int(h * 0.16)), (px + 18, beam + int(h * 0.16)),
+                   (px, beam + int(h * 0.34))], fill=(160, 130, 90))
+        d.ellipse([px - 18, beam + int(h * 0.14), px + 18, beam + int(h * 0.2)],
                   fill=(160, 130, 90))
-        d.ellipse([px - 20, y + 42, px + 20, y + 50], fill=(160, 130, 90))
-    d.ellipse([cx - 10, y + 10, cx + 10, y + 24], fill=(212, 175, 55))
-    d.rectangle([cx - 34, y + int(h * 0.78), cx + 34, y + int(h * 0.86)],
+    d.ellipse([cx - 10, top - 4, cx + 10, top + 8], fill=(212, 175, 55))
+    d.rectangle([cx - 34, base, cx + 34, base + int(h * 0.08)],
                 fill=(90, 70, 50))
-    gx, gy = x + int(w * 0.68), y + int(h * 0.52)
-    d.rectangle([gx, gy, gx + 34, gy + 10], fill=(120, 72, 32))
-    d.rectangle([gx + 13, gy + 10, gx + 18, gy + 26], fill=(90, 55, 25))
+    gx, gy = x + int(w * 0.68), y + int(h * 0.55)
+    d.rectangle([gx, gy, gx + 30, gy + int(h * 0.18)], fill=(120, 72, 32))
+    d.rectangle([gx + 11, gy + int(h * 0.18), gx + 15, gy + int(h * 0.35)],
+                fill=(90, 55, 25))
 
 
 def scene_waves(d, x, y, w, h):
     d.rectangle([x, y, x + w, y + h], fill=(127, 179, 213))
-    d.ellipse([x + w - 50, y + 8, x + w - 18, y + 40], fill=(250, 214, 90))
+    d.ellipse([x + w - 44, y + int(h * 0.1), x + w - 16,
+               y + int(h * 0.1) + int(h * 0.6)], fill=(250, 214, 90))
     d.rectangle([x, y + int(h * 0.58), x + w, y + h], fill=(40, 110, 170))
     for i in range(3):
         wy = y + int(h * (0.6 + 0.09 * i))
@@ -370,9 +397,12 @@ def scene_waves(d, x, y, w, h):
     _poly(d, [(cx + 44, cy - 6), (cx + 70, cy - 26), (cx + 66, cy + 2),
               (cx + 58, cy + 8)], fill=(40, 60, 90))
     d.ellipse([cx - 52, cy - 12, cx - 34, cy + 2], fill=(30, 50, 75))
-    d.ellipse([cx - 14, cy - 22, cx - 6, cy - 14], fill=(200, 225, 240))
-    d.line([cx - 10, cy - 22, cx - 18, cy - 34], fill=(220, 235, 245), width=3)
-    d.line([cx - 10, cy - 22, cx - 2, cy - 34], fill=(220, 235, 245), width=3)
+    d.ellipse([cx - 12, cy - int(h * 0.3), cx - 4, cy - int(h * 0.12)],
+              fill=(200, 225, 240))
+    d.line([cx - 10, cy - int(h * 0.3), cx - 18, cy - int(h * 0.45)],
+           fill=(220, 235, 245), width=3)
+    d.line([cx - 10, cy - int(h * 0.3), cx - 2, cy - int(h * 0.45)],
+           fill=(220, 235, 245), width=3)
 
 
 def scene_warning(d, x, y, w, h):
@@ -422,61 +452,58 @@ def fit_single(draw, text, width, start_size, name="sans_b", min_size=8):
 
 def draw_lead(d, story, x, y, w):
     scene = SCENES[story["art"]]
-    d.rectangle([x, y, x + w - 1, y + 117], fill=CREAM_DARK, outline=INK, width=2)
-    scene(d, x + 2, y + 2, w - 4, 114)
-    ky = y + 124
+    d.rectangle([x, y, x + w - 1, y + 80], fill=CREAM_DARK, outline=INK, width=2)
+    scene(d, x + 2, y + 2, w - 4, 76)
+    ky = y + 86
     kick = font("sans_b", 11)
     d.text((x, ky), story["kicker"], font=kick, fill=RED)
     tag = story["tag"]
     tw = text_w(d, tag, kick)
     d.text((x + w - tw, ky), tag, font=kick, fill=BLUE)
     hy = ky + 18
-    draw_wrapped(d, x, hy, story["headline"], w, 19, 2, name="serif_b", leading=22)
-    by = hy + 44
-    draw_wrapped(d, x, by, story["body"], w, 13, 5, leading=15)
-    sy = by + 76
+    draw_wrapped(d, x, hy, story["headline"], w, 19, 2, name="serif_b",
+                 leading=21, min_size=17)
+    by = hy + 42
+    draw_wrapped(d, x, by, story["body"], w, 13, 4, leading=15, min_size=13)
+    sy = by + 62
     src = "Source: %s · %s" % (story["source"], story["region"])
-    d.text((x, sy), src, font=font("sans_i", 11), fill=GREY)
+    d.text((x, sy), src, font=font("sans_i", 11), fill=DARKGREY)
 
 
 def draw_card(d, story, x, y, w):
     scene = SCENES[story["art"]]
-    d.rectangle([x, y, x + w - 1, y + 55], fill=CREAM_DARK, outline=INK, width=1)
-    scene(d, x + 1, y + 1, w - 2, 54)
-    hy = y + 60
-    draw_wrapped(d, x, hy, story["headline"], w, 12, 2, name="sans_b", leading=14)
+    d.rectangle([x, y, x + w - 1, y + 40], fill=CREAM_DARK, outline=INK, width=1)
+    scene(d, x + 1, y + 1, w - 2, 38)
+    hy = y + 44
+    draw_wrapped(d, x, hy, story["headline"], w, 12, 2, name="sans_b",
+                 leading=14, min_size=12)
     by = hy + 28
-    draw_wrapped(d, x, by, story["body"], w, 10, 4, leading=12)
-    sy = by + 46
-    src = "Source: %s · %s" % (story["source"], story["region"])
-    fnt = fit_single(d, src, w, 9, name="sans_i")
-    d.text((x, sy), src, font=fnt, fill=GREY)
+    draw_wrapped(d, x, by, story["body"], w, 12, 5, leading=15, min_size=12)
+    sy = by + 78
+    src = "Src: %s · %s" % (story["source"], story["region"])
+    d.text((x, sy), src, font=font("sans_i", 11), fill=DARKGREY)
 
 
-def draw_also(d, items, x0, y0, col_w, gap, rows, budget):
-    """25 items in 5 columns; auto-shrink font until total height fits budget."""
-    for size in (10, 9.5, 9, 8.5, 8):
-        fnt = font("sans", size)
-        lh = int(size * 1.25)
-        heights = []
-        for r in range(rows):
-            rh = 0
-            for c in range(5):
-                idx = r * 5 + c
-                if idx >= len(items):
-                    continue
-                it = items[idx]
-                text = "• %s (%s · %s)" % (it["text"], it["source"], it["region"])
-                lines = wrap(d, text, fnt, col_w)
-                rh = max(rh, len(lines) * lh)
-            heights.append(rh)
-        total = sum(heights) + gap * (rows - 1)
-        if total <= budget:
-            break
+def draw_also(d, items, x0, y0, col_w, col_gap, rows, budget, row_gap=4):
+    """25 items in 4 columns at a fixed 11px (never auto-shrunk below the
+    legibility floor). Items are pre-shortened so each wraps to 2 lines."""
+    fnt = font("sans", 11)
+    lh = 13
+    heights = []
+    for r in range(rows):
+        rh = 0
+        for c in range(4):
+            idx = r * 4 + c
+            if idx >= len(items):
+                continue
+            it = items[idx]
+            text = "• %s (%s · %s)" % (it["text"], it["source"], it["region"])
+            rh = max(rh, len(wrap(d, text, fnt, col_w)) * lh)
+        heights.append(rh)
     y = y0
     for r in range(rows):
-        for c in range(5):
-            idx = r * 5 + c
+        for c in range(4):
+            idx = r * 4 + c
             if idx >= len(items):
                 continue
             it = items[idx]
@@ -484,9 +511,9 @@ def draw_also(d, items, x0, y0, col_w, gap, rows, budget):
             lines = wrap(d, text, fnt, col_w)
             yy = y
             for line in lines:
-                d.text((x0 + c * (col_w + gap), yy), line, font=fnt, fill=INK)
+                d.text((x0 + c * (col_w + col_gap), yy), line, font=fnt, fill=INK)
                 yy += lh
-        y += heights[r] + gap
+        y += heights[r] + row_gap
     return y
 
 
@@ -512,27 +539,28 @@ def render(data):
     rf = font("sans_b", 11)
     d.text((W - MX - text_w(d, right, rf), 66), right, font=rf, fill=RED)
 
-    # Leads: 3 columns
+    # Leads: 3 columns (scene 80 + kicker + headline + 4-line body + source)
     lw = (CW - 2 * 12) // 3
     for i, story in enumerate(leads):
         draw_lead(d, story, MX + i * (lw + 12), 88, lw)
-    rule(d, 370)
+    rule(d, 320)
 
-    # Cards: 2 rows x 5 columns
+    # Cards: 2 rows x 5 columns (scene 40 + headline + 5-line body + source)
     cw = (CW - 4 * 10) // 5
     for r in range(2):
         for c in range(5):
             story = cards[r * 5 + c]
-            draw_card(d, story, MX + c * (cw + 10), 378 + r * 156, cw)
-    rule(d, 690)
+            draw_card(d, story, MX + c * (cw + 10), 328 + r * 164, cw)
+    rule(d, 662)
 
-    # ALSO ON
+    # ALSO ON: 4 columns, fixed 11px, 7 rows of 2 lines (206px, ends ~894)
     ah = font("serif_b", 14)
-    d.text((MX, 696), "ALSO ON", font=ah, fill=INK)
+    d.text((MX, 668), "ALSO ON", font=ah, fill=INK)
     af = font("sans_b", 11)
-    d.text((MX + 92, 699), "— 25 MORE STORIES, EVERY ONE SOURCED",
-           font=af, fill=GREY)
-    draw_also(d, also, MX, 716, cw, 10, 5, 174)
+    d.text((MX + 92, 671), "— 25 MORE STORIES, EVERY ONE SOURCED",
+           font=af, fill=DARKGREY)
+    aw = (CW - 3 * 12) // 4
+    draw_also(d, also, MX, 688, aw, 12, 7, 208)
 
     # Markets strip
     mf = fit_single(d, data["markets"], CW, 11)
