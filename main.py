@@ -177,8 +177,12 @@ def scene_flames(d, x, y, w, h):
         top = y + h - int(h * fh)
         _poly(d, [(cx - 26, y + h), (cx - 8, top + 26), (cx, top),
                   (cx + 8, top + 26), (cx + 26, y + h)], fill=col)
-        _poly(d, [(cx - 12, y + h), (cx - 4, top + 44), (cx, top + 22),
-                  (cx + 4, top + 44), (cx + 12, y + h)], fill=(250, 220, 90))
+        # Clamp the inner flame's lower points to the box bottom: for short
+        # flames top + 44 runs past y + h and the polygon dipped below the
+        # box (flames 1 and 4 poked yellow triangles into the kicker row).
+        low = min(top + 44, y + h)
+        _poly(d, [(cx - 12, y + h), (cx - 4, low), (cx, top + 22),
+                  (cx + 4, low), (cx + 12, y + h)], fill=(250, 220, 90))
 
 
 def scene_court(d, x, y, w, h):
@@ -450,10 +454,20 @@ def fit_single(draw, text, width, start_size, name="sans_b", min_size=8):
     return font(name, min_size)
 
 
-def draw_lead(d, story, x, y, w):
-    scene = SCENES[story["art"]]
+def draw_scene(img, art, x, y, w, h):
+    """Render one scene onto its own tile and paste it, so no scene element
+    can ever paint outside its box. Scene functions draw rows 0..h
+    inclusive, so the tile is h + 1 tall to keep the bottom row identical.
+    This clips the tunnel arc (pieslice to 1.15h) and any other overshoot."""
+    tile = Image.new("RGB", (w, h + 1), CREAM_DARK)
+    td = ImageDraw.Draw(tile)
+    SCENES[art](td, 0, 0, w, h)
+    img.paste(tile, (x, y))
+
+
+def draw_lead(img, d, story, x, y, w):
     d.rectangle([x, y, x + w - 1, y + 80], fill=CREAM_DARK, outline=INK, width=2)
-    scene(d, x + 2, y + 2, w - 4, 76)
+    draw_scene(img, story["art"], x + 2, y + 2, w - 4, 76)
     ky = y + 86
     kick = font("sans_b", 11)
     d.text((x, ky), story["kicker"], font=kick, fill=RED)
@@ -470,10 +484,9 @@ def draw_lead(d, story, x, y, w):
     d.text((x, sy), src, font=font("sans_i", 11), fill=DARKGREY)
 
 
-def draw_card(d, story, x, y, w):
-    scene = SCENES[story["art"]]
+def draw_card(img, d, story, x, y, w):
     d.rectangle([x, y, x + w - 1, y + 40], fill=CREAM_DARK, outline=INK, width=1)
-    scene(d, x + 1, y + 1, w - 2, 38)
+    draw_scene(img, story["art"], x + 1, y + 1, w - 2, 38)
     hy = y + 44
     draw_wrapped(d, x, hy, story["headline"], w, 12, 2, name="sans_b",
                  leading=14, min_size=12)
@@ -542,7 +555,7 @@ def render(data):
     # Leads: 3 columns (scene 80 + kicker + headline + 4-line body + source)
     lw = (CW - 2 * 12) // 3
     for i, story in enumerate(leads):
-        draw_lead(d, story, MX + i * (lw + 12), 88, lw)
+        draw_lead(img, d, story, MX + i * (lw + 12), 88, lw)
     rule(d, 320)
 
     # Cards: 2 rows x 5 columns (scene 40 + headline + 5-line body + source)
@@ -550,7 +563,7 @@ def render(data):
     for r in range(2):
         for c in range(5):
             story = cards[r * 5 + c]
-            draw_card(d, story, MX + c * (cw + 10), 328 + r * 164, cw)
+            draw_card(img, d, story, MX + c * (cw + 10), 328 + r * 164, cw)
     rule(d, 662)
 
     # ALSO ON: 4 columns, fixed 11px, 7 rows of 2 lines (206px, ends ~894)
