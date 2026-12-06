@@ -26,7 +26,7 @@ RULE = (90, 82, 66)
 
 # Same data as stories.json, embedded so a broken stories.json still renders
 # byte-identical output.
-FALLBACK_JSON = r"""{"also":[{"region":"AFRICA","source":"Tunisian officials","tag":"REPORTED","text":"Tunisia boat sinks: 23 migrants dead"},{"region":"MIDDLE EAST","source":"IDF","tag":"CONFIRMED","text":"Israel kills six suspects near Syria zone"},{"region":"UNITED STATES","source":"US officials","tag":"REPORTED","text":"Iran hackers stole jail data, sent bomb threats"},{"region":"UNITED STATES","source":"US federal judge","tag":"CONFIRMED","text":"Kennedy Center to close for 2 years: judge"},{"region":"UNITED STATES","source":"ICE","tag":"CONFIRMED","text":"Man in hospital after ICE shooting in Texas"},{"region":"UNITED STATES","source":"FAA","tag":"CONFIRMED","text":"FAA ground stop, storms snarl holiday travel"},{"region":"GLOBAL","source":"UK officials","tag":"CONFIRMED","text":"King Charles, tech leaders unveil AI principles"},{"region":"EAST ASIA","source":"US military","tag":"OFFICIAL","text":"US sets new off-base rules after Okinawa murder"},{"region":"UNITED STATES","source":"US Commerce Dept.","tag":"REPORTED","text":"Nvidia's Huang accused over transcript"},{"region":"SE ASIA","source":"ICC","tag":"CONFIRMED","text":"ICC hears Duterte linked to death squads"},{"region":"LATIN AMERICA","source":"Cuban officials","tag":"REPORTED","text":"Leaflet drop over Havana; Cuba condemns it"},{"region":"EUROPE","source":"Spanish police","tag":"OFFICIAL","text":"Spain IDs 62 Moroccan spies in Ceuta"},{"region":"EUROPE","source":"EU","tag":"OFFICIAL","text":"EU plans curbs on scrap, mineral exports"},{"region":"EUROPE","source":"Reuters","tag":"OFFICIAL","text":"Lithuania ends Kaliningrad border mission"},{"region":"UNITED STATES","source":"RFE/RL","tag":"REPORTED","text":"Senate to vote 7 Dec on Ukraine Act, sanctions"},{"region":"EUROPE","source":"Ukrainian officials","tag":"OFFICIAL","text":"Ukraine, Poland expose Russian sabotage ring"},{"region":"RUSSIA","source":"Moscow","tag":"CONFIRMED","text":"Russia summons French, UK envoys on transcript"},{"region":"MIDDLE EAST","source":"Rights group","tag":"REPORTED","text":"Probe urged into Israeli looting in Gaza"},{"region":"EAST ASIA","source":"Tesla","tag":"CONFIRMED","text":"Tesla FSD launches in China as Level 2 aid"},{"region":"EUROPE","source":"UK court","tag":"CONFIRMED","text":"Brand appeals rape, assault conviction"},{"region":"UNITED STATES","source":"US Supreme Court","tag":"CONFIRMED","text":"Top court lets Fort Hood execution proceed"},{"region":"EAST ASIA","source":"Hong Kong court","tag":"CONFIRMED","text":"Hong Kong's Wong appeals 10-year sentence"},{"region":"SOUTH ASIA","source":"Indian officials","tag":"OFFICIAL","text":"India, Bangladesh end 6th boundary talks"},{"region":"UKRAINE","source":"Ukrenergo","tag":"OFFICIAL","text":"Drones hit Ukraine grid; cuts in 4 regions"},{"region":"GLOBAL","source":"TSMC","tag":"REPORTED","text":"Trump: US leads AI race as TSMC pledges $100bn"}],"cards":[{"art":"talks","body":"US-mediated talks between Russia and Ukraine ended in Abu Dhabi with no breakthrough. Envoys Witkoff and Kushner now head to Moscow.","headline":"ABU DHABI TALKS END, NO DEAL","kicker":"UKRAINE","region":"UKRAINE","source":"EU/NATO","tag":"REPORTED"},{"art":"blast","body":"An explosion at Russia's Sarov nuclear weapons research centre killed five employees on Thursday evening. The centre blamed an accident.","headline":"SAROV BLAST KILLS FIVE","kicker":"RUSSIA","region":"RUSSIA","source":"Sarov centre","tag":"OFFICIAL"},{"art":"tunnel","body":"Twenty-six died after a truck caught fire in the Jikeng Tunnel in Fujian, China, late on Friday. Thick smoke trapped vehicles behind it.","headline":"TUNNEL FIRE KILLS 26 IN CHINA","kicker":"CHINA","region":"EAST ASIA","source":"CCTV","tag":"CONFIRMED"},{"art":"mine","body":"Militants took hostages, including two Australians, in an attack on the Reko Diq copper-gold mine camp in Balochistan, Pakistan.","headline":"HOSTAGES AT PAKISTAN MINE","kicker":"PAKISTAN","region":"SOUTH ASIA","source":"Barrick","tag":"REPORTED"},{"art":"davos","body":"The World Economic Forum elected outgoing ECB president Christine Lagarde as its next chair on Friday. She starts in late March.","headline":"LAGARDE TO LEAD DAVOS FORUM","kicker":"ECONOMY","region":"EUROPE","source":"WEF","tag":"CONFIRMED"},{"art":"coin","body":"India's central bank raised its key repo rate by 50 basis points to 6% on Friday, its second straight increase, to tame high inflation.","headline":"INDIA HIKES RATES TO 6%","kicker":"INDIA","region":"SOUTH ASIA","source":"RBI","tag":"OFFICIAL"},{"art":"home","body":"Opposition leader Edmundo González returned to Venezuela from exile in Spain on Thursday after more than two years. Crowds greeted him.","headline":"GONZÁLEZ COMES HOME","kicker":"VENEZUELA","region":"LATIN AMERICA","source":"Al Jazeera","tag":"CONFIRMED"},{"art":"gavel","body":"A Hong Kong jury convicted three men of murdering influencer Abby Choi, whose remains were found in 2023. All three got life sentences.","headline":"CHOI MURDER VERDICTS","kicker":"HONG KONG","region":"EAST ASIA","source":"SCMP","tag":"CONFIRMED"},{"art":"waves","body":"Ukraine said Operation Whale retook 37 settlements and over 800 sq km around Oleksandrivka in ten months, pushing Russia out of the region.","headline":"UKRAINE'S WHALE GAINS","kicker":"UKRAINE","region":"UKRAINE","source":"ISW","tag":"OFFICIAL"},{"art":"warning","body":"Trump warned at the Reagan Forum that Washington could launch further action against Iran. Vice-President Vance met Gulf officials.","headline":"TRUMP WARNS TEHRAN AGAIN","kicker":"UNITED STATES","region":"MIDDLE EAST","source":"Reagan Forum","tag":"CONFIRMED"}],"date":"Saturday 5 December 2026","leads":[{"art":"jet","body":"A US Air Force F-16 went down near the Strait of Hormuz on Friday. Its pilot was rescued by an uncrewed drone boat, US Central Command confirmed, and is in good condition.","headline":"F-16 DOWN NEAR HORMUZ, PILOT SAVED BY DRONE BOAT","kicker":"THE STRAIT","region":"HORMUZ","source":"CENTCOM","tag":"CONFIRMED"},{"art":"flames","body":"At least 62 people were killed and 69 injured in unrest across Indonesia's Papua region, police said on Friday, after rallies marking Papua's 1961 independence declaration.","headline":"PAPUA: 62 DEAD AS RIOTS SPREAD","kicker":"INDONESIA","region":"INDONESIA","source":"Indonesian police","tag":"OFFICIAL"},{"art":"court","body":"Former national security adviser John Bolton was sentenced on Friday to six months in prison for mishandling classified information. He pleaded guilty and must pay a $2.25m fine.","headline":"BOLTON GETS SIX MONTHS IN PRISON","kicker":"WASHINGTON","region":"UNITED STATES","source":"Greenbelt court","tag":"CONFIRMED"}],"markets":"MARKETS — FRI 4 DEC CLOSE: DOW 50,761 −0.8% · S&P 7,297 −1.5% · NASDAQ 24,187 −2.4% · GOLD $3,810 +1.0% · BRENT $91.63 −1.4% · WTI $83.18 −1.4% · BTC $48,256 −7.0% · 10Y 5.02%"}"""
+FALLBACK_JSON = r"""{"also":[{"region":"AFRICA","source":"Tunisian officials","tag":"REPORTED","text":"Tunisia boat sinks: 23 migrants dead"},{"region":"MIDDLE EAST","source":"IDF","tag":"CONFIRMED","text":"Israel kills six suspects near Syria zone"},{"region":"UNITED STATES","source":"US officials","tag":"REPORTED","text":"Iran hackers stole jail data, sent bomb threats"},{"region":"UNITED STATES","source":"US federal judge","tag":"CONFIRMED","text":"Kennedy Center to close for 2 years: judge"},{"region":"UNITED STATES","source":"ICE","tag":"CONFIRMED","text":"Man in hospital after ICE shooting in Texas"},{"region":"UNITED STATES","source":"FAA","tag":"CONFIRMED","text":"FAA ground stop, storms snarl holiday travel"},{"region":"UNITED STATES","source":"US Commerce Dept.","tag":"REPORTED","text":"Nvidia's Huang accused over transcript"},{"region":"SE ASIA","source":"ICC","tag":"CONFIRMED","text":"ICC hears Duterte linked to death squads"},{"region":"UKRAINE","source":"RFE/RL","tag":"REPORTED","text":"Senate to vote 7 Dec on Ukraine Act, sanctions"},{"region":"EUROPE","source":"Ukrainian officials","tag":"OFFICIAL","text":"Ukraine, Poland expose Russian sabotage ring"},{"region":"EUROPE","source":"Moscow","tag":"CONFIRMED","text":"Russia summons French, UK envoys on transcript"},{"region":"EAST ASIA","source":"Tesla","tag":"CONFIRMED","text":"Tesla FSD launches in China as Level 2 aid"},{"region":"UKRAINE","source":"Ukrenergo","tag":"OFFICIAL","text":"Drones hit Ukraine grid; cuts in 4 regions"},{"region":"GLOBAL","source":"TSMC","tag":"REPORTED","text":"Trump: US leads AI race as TSMC pledges $100bn"},{"region":"MIDDLE EAST","source":"CENTCOM","tag":"CONFIRMED","text":"CENTCOM launches Iron Gate, disables ship"},{"region":"HORMUZ","source":"IRGC","tag":"REPORTED","text":"IRGC claims 2 more tankers hit mines"},{"region":"HORMUZ","source":"Trump","tag":"CONFIRMED","text":"Trump confirms minor strikes on Qeshm"},{"region":"UNITED STATES","source":"CNN","tag":"CONFIRMED","text":"Waltz named press secretary, starts Jan 1"},{"region":"EAST ASIA","source":"CNSA","tag":"CONFIRMED","text":"Tianwen-2 grabs first asteroid samples"},{"region":"UNITED STATES","source":"Reuters","tag":"CONFIRMED","text":"Nvidia delays 10-Q filing; shares fall 7.8%"},{"region":"UNITED STATES","source":"TechCrunch","tag":"CONFIRMED","text":"Cognition raises $3bn at $78bn value"},{"region":"INDONESIA","source":"Polda Jatim","tag":"CONFIRMED","text":"Malang bullying: 6 more child victims found"},{"region":"EAST ASIA","source":"SCMP","tag":"CONFIRMED","text":"Choi murder verdicts: 3 get life terms"},{"region":"UKRAINE","source":"ISW","tag":"OFFICIAL","text":"Operation Whale retook 37 settlements"},{"region":"MIDDLE EAST","source":"Reagan Forum","tag":"CONFIRMED","text":"Trump warns Tehran of further action"}],"cards":[{"art":"jet","body":"A US Air Force F-16 went down near the Strait of Hormuz on Friday. Its pilot was rescued by an uncrewed drone boat, US Central Command confirmed.","headline":"F-16 DOWN, PILOT SAVED BY DRONE BOAT","kicker":"THE STRAIT","region":"HORMUZ","source":"CENTCOM","tag":"CONFIRMED"},{"art":"flames","body":"At least 62 people were killed and 69 injured in unrest across Indonesia's Papua region, police said on Friday. Reinforcements arrived by Saturday.","headline":"PAPUA: 62 DEAD AS RIOTS SPREAD","kicker":"INDONESIA","region":"INDONESIA","source":"Indonesian police","tag":"OFFICIAL"},{"art":"court","body":"Ex-national security adviser John Bolton got six months in prison on Friday for mishandling classified files. He must also pay a $2.25m fine.","headline":"BOLTON GETS SIX MONTHS IN PRISON","kicker":"WASHINGTON","region":"UNITED STATES","source":"US court","tag":"CONFIRMED"},{"art":"tanker","body":"A projectile struck the Indian tanker MT Desh Viraat off Fujairah on Saturday, starting a fire. All 33 Indian crew are safe, officials said.","headline":"TANKER HIT OFF FUJAIRAH","kicker":"FUJAIRAH","region":"MIDDLE EAST","source":"UKMTO","tag":"CONFIRMED"},{"art":"tunnel","body":"Twenty-six died after a truck caught fire in the Jikeng Tunnel in Fujian late on Friday. Most were on a bus behind it. Five were detained.","headline":"TUNNEL FIRE KILLS 26 IN CHINA","kicker":"CHINA","region":"EAST ASIA","source":"CCTV","tag":"CONFIRMED"},{"art":"blast","body":"An explosion at Russia's Sarov nuclear weapons research centre killed five employees on Thursday evening. The centre blamed an accident.","headline":"SAROV BLAST KILLS FIVE","kicker":"RUSSIA","region":"RUSSIA","source":"Sarov centre","tag":"OFFICIAL"},{"art":"talks","body":"US-mediated talks between Russia and Ukraine ended in Abu Dhabi with no breakthrough. Envoys Witkoff and Kushner now head to Moscow.","headline":"ABU DHABI TALKS END, NO DEAL","kicker":"UKRAINE","region":"UKRAINE","source":"EU/NATO","tag":"REPORTED"},{"art":"davos","body":"The World Economic Forum elected outgoing ECB president Christine Lagarde as its next chair on Friday. She starts in late March.","headline":"LAGARDE TO LEAD DAVOS FORUM","kicker":"ECONOMY","region":"EUROPE","source":"WEF","tag":"CONFIRMED"},{"art":"coin","body":"India's central bank raised its key repo rate by 50 basis points to 6% on Friday, its second straight increase, to tame high inflation.","headline":"INDIA HIKES RATES TO 6%","kicker":"INDIA","region":"SOUTH ASIA","source":"RBI","tag":"OFFICIAL"},{"art":"home","body":"Opposition leader Edmundo González returned to Venezuela from exile in Spain on Thursday after more than two years. Crowds greeted him.","headline":"GONZÁLEZ COMES HOME","kicker":"VENEZUELA","region":"LATIN AMERICA","source":"Al Jazeera","tag":"CONFIRMED"}],"date":"Saturday 5 December 2026","leads":[{"art":"missile","body":"Houthi missiles targeted Riyadh and hit a Red Sea port on Saturday. Saudi defences shot down a missile aimed at the capital, then the coalition launched a decisive response against the Houthis in Yemen.","headline":"SAUDI-HOUTHI WAR ERUPTS","kicker":"RIYADH","region":"MIDDLE EAST","source":"Reuters","tag":"CONFIRMED"},{"art":"mine","body":"Gunmen stormed Barrick's Reko Diq mine in Pakistan and executed eight hostages, one Australian, two South Africans and five Pakistanis. About 950 people were rescued.","headline":"REKO DIQ: 8 HOSTAGES EXECUTED","kicker":"PAKISTAN","region":"SOUTH ASIA","source":"CNN","tag":"CONFIRMED"},{"art":"rifles","body":"Former Army major Nidal Hasan was executed by a 14-soldier firing squad at Fort Hood on Saturday, the US military's first firing squad since World War II. He was pronounced dead at 1:17 p.m.","headline":"HASAN EXECUTED BY FIRING SQUAD","kicker":"FORT HOOD","region":"UNITED STATES","source":"AP","tag":"CONFIRMED"}],"markets":"MARKETS — FRI 4 DEC CLOSE: DOW 50,761 −0.8% · S&P 7,297 −1.5% · NASDAQ 24,187 −2.4% · GOLD $3,783 +0.3% · BRENT $91.63 −1.4% · WTI $83.15 −1.4% · BTC $47,872 −9.3% · 10Y 5.02%"}"""
 
 
 def output_path():
@@ -425,12 +425,81 @@ def scene_warning(d, x, y, w, h):
     d.ellipse([cx + 30, y + int(h * 0.34), cx + 42, y + int(h * 0.44)], fill=(60, 60, 60))
 
 
+
+def scene_missile(d, x, y, w, h):
+    d.rectangle([x, y, x + w, y + h], fill=(18, 28, 58))
+    for sx, sy in [(0.12, 0.14), (0.3, 0.08), (0.55, 0.18), (0.85, 0.1),
+                   (0.7, 0.3), (0.42, 0.26)]:
+        d.ellipse([x + int(w * sx) - 2, y + int(h * sy) - 2,
+                   x + int(w * sx) + 2, y + int(h * sy) + 2], fill=(230, 230, 220))
+    for bx, bw, bh in [(0.02, 0.22, 0.3), (0.28, 0.2, 0.44), (0.52, 0.24, 0.34),
+                       (0.8, 0.18, 0.26)]:
+        d.rectangle([x + int(w * bx), y + h - int(h * bh),
+                     x + int(w * (bx + bw)), y + h], fill=(38, 38, 48))
+    # Intercept burst (top right) + incoming missile (diagonal, nose up-right)
+    bx, by = x + int(w * 0.74), y + int(h * 0.24)
+    br = int(min(w, h) * 0.13)
+    _poly(d, [(bx, by - br), (bx + 6, by - 6), (bx + br, by), (bx + 6, by + 6),
+              (bx, by + br), (bx - 6, by + 6), (bx - br, by), (bx - 6, by - 6)],
+          fill=(240, 120, 30))
+    d.ellipse([bx - 5, by - 5, bx + 5, by + 5], fill=(250, 220, 90))
+    mx, my = x + int(w * 0.42), y + int(h * 0.52)
+    _poly(d, [(mx - 34, my + 18), (mx + 26, my - 22), (mx + 34, my - 14),
+              (mx - 26, my + 26)], fill=(210, 210, 205))
+    _poly(d, [(mx - 34, my + 18), (mx - 46, my + 30), (mx - 24, my + 30)],
+          fill=(240, 120, 30))
+    d.line([mx - 46, my + 30, mx - 58, my + 40], fill=(240, 190, 60), width=4)
+
+
+def scene_rifles(d, x, y, w, h):
+    d.rectangle([x, y, x + w, y + h], fill=(178, 168, 132))
+    d.rectangle([x, y + int(h * 0.8), x + w, y + h], fill=(120, 100, 70))
+    d.rectangle([x, y + int(h * 0.72), x + w, y + int(h * 0.8)], fill=(140, 120, 90))
+    for fx in [0.16, 0.38, 0.6, 0.82]:
+        cx = x + int(w * fx)
+        hr = int(h * 0.09)
+        d.ellipse([cx - hr, y + int(h * 0.16), cx + hr, y + int(h * 0.16) + 2 * hr],
+                  fill=(40, 44, 52))
+        _poly(d, [(cx - int(w * 0.055), y + int(h * 0.78)),
+                  (cx - int(w * 0.045), y + int(h * 0.36)),
+                  (cx + int(w * 0.045), y + int(h * 0.36)),
+                  (cx + int(w * 0.055), y + int(h * 0.78))], fill=(40, 44, 52))
+        d.line([cx + 4, y + int(h * 0.4), cx + int(w * 0.09), y + int(h * 0.12)],
+               fill=(20, 20, 20), width=4)
+
+
+def scene_tanker(d, x, y, w, h):
+    d.rectangle([x, y, x + w, y + h], fill=(159, 195, 232))
+    d.rectangle([x, y + int(h * 0.58), x + w, y + h], fill=(47, 109, 163))
+    for i in range(3):
+        wx = x + 12 + i * int(w / 3)
+        d.arc([wx, y + int(h * 0.66), wx + 40, y + int(h * 0.78)],
+              200, 340, fill=(220, 235, 245), width=3)
+    hx, hy = x + int(w * 0.1), y + int(h * 0.52)
+    hw = int(w * 0.8)
+    hh = int(h * 0.26)
+    d.rectangle([hx, hy, hx + hw, hy + hh], fill=(40, 44, 52))
+    d.rectangle([hx, hy + hh - 6, hx + hw, hy + hh], fill=(200, 60, 50))
+    d.rectangle([hx + int(hw * 0.72), hy - int(h * 0.2), hx + int(hw * 0.86),
+                 hy], fill=(235, 235, 230))
+    d.rectangle([hx + int(hw * 0.76), hy - int(h * 0.26), hx + int(hw * 0.82),
+                 hy - int(h * 0.2)], fill=(40, 44, 52))
+    fx = hx + int(hw * 0.3)
+    d.ellipse([fx - 10, hy - 14, fx + 10, hy + 2], fill=(240, 120, 30))
+    d.ellipse([fx - 5, hy - 20, fx + 5, hy - 8], fill=(250, 220, 90))
+    for sx, sy, sr in [(0.8, 0.32, 0.1), (0.86, 0.24, 0.08), (0.74, 0.22, 0.06)]:
+        r = int(h * sr)
+        d.ellipse([x + int(w * sx) - r, y + int(h * sy) - r,
+                   x + int(w * sx) + r, y + int(h * sy) + r], fill=(150, 150, 150))
+
+
 SCENES = {
     "jet": scene_jet, "flames": scene_flames, "court": scene_court,
     "talks": scene_talks, "blast": scene_blast, "tunnel": scene_tunnel,
     "mine": scene_mine, "davos": scene_davos, "coin": scene_coin,
     "home": scene_home, "gavel": scene_gavel, "waves": scene_waves,
-    "warning": scene_warning,
+    "warning": scene_warning, "missile": scene_missile,
+    "rifles": scene_rifles, "tanker": scene_tanker,
 }
 
 
@@ -581,8 +650,8 @@ def render(data):
     rule(d, 918, 1)
 
     # Numbers strip
-    nums = ("62 DEAD IN PAPUA · 26 DEAD IN FUJIAN · 5 DEAD IN SAROV · "
-            "37 SETTLEMENTS RETAKEN · RBI 6% · BTC $48,256")
+    nums = ("8 HOSTAGES KILLED · 62 DEAD IN PAPUA · 26 DEAD IN FUJIAN · "
+            "5 DEAD IN SAROV · RBI 6% · BTC $47,872")
     nf = fit_single(d, nums, CW, 11)
     d.text((MX, 922), nums, font=nf, fill=RED)
 
